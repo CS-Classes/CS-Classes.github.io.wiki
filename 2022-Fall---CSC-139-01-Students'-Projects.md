@@ -14,6 +14,10 @@ Welcome to the CS-Classes.github.io wiki!
 > * [https://micah-ferguson.github.io/](https://micah-ferguson.github.io/) ([Project1](https://micah-ferguson.github.io/project1/resume.html), [Project2](https://micah-ferguson.github.io/project%202/resume.html))
 > * [https://github.com/micah-ferguson/micah-ferguson.github.io](https://github.com/micah-ferguson/micah-ferguson.github.io)
 
+* Mr. Flynn
+> * [https://jasperflynn14.github.io/](https://jasperflynn14.github.io/)
+> * [https://github.com/jasperflynn14/jasperflynn14.github.io](https://github.com/jasperflynn14/jasperflynn14.github.io)
+
 * Ms. Gerhart
 > * [https://alyssagerhart.github.io/](https://alyssagerhart.github.io/)
 > * [https://github.com/alyssagerhart](https://github.com/alyssagerhart)
@@ -29,6 +33,10 @@ Welcome to the CS-Classes.github.io wiki!
 * Ms. Shuaib
 > * [https://vintageblu.github.io/](https://vintageblu.github.io/)
 > * [https://github.com/vintageblu/vintageblu.github.io](https://github.com/vintageblu/vintageblu.github.io)
+
+* Mr. Sosa
+> * [https://josuerd1.github.io/](https://josuerd1.github.io/)
+> * [https://github.com/Josuerd1/Josuerd1.github.io](https://github.com/Josuerd1/Josuerd1.github.io)
 
 * Mr. Williams
 > * [https://benedictdon556.github.io/](https://benedictdon556.github.io/)
